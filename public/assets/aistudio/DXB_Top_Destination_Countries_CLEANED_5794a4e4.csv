@@ -1,0 +1,17 @@
+year,rank,country,passengers_million,source,source_quality_flag,audit_note
+2018,1,India,11.9,Dubai Airports Fact File (archived),Secondary / operator fact file — trace to primary release,Selected top-country records only; not full nationality profile or total passenger market.
+2018,2,Saudi Arabia,6.3,Dubai Airports Fact File (archived),Secondary / operator fact file — trace to primary release,Selected top-country records only; not full nationality profile or total passenger market.
+2018,3,United Kingdom,6.2,Dubai Airports Fact File (archived),Secondary / operator fact file — trace to primary release,Selected top-country records only; not full nationality profile or total passenger market.
+2018,4,China,3.6,Dubai Airports Fact File (archived),Secondary / operator fact file — trace to primary release,Selected top-country records only; not full nationality profile or total passenger market.
+2022,1,India,9.8,Dubai Airports Fact File 2022,Secondary / operator fact file — trace to primary release,Selected top-country records only; not full nationality profile or total passenger market.
+2022,2,Saudi Arabia,4.9,Dubai Airports Fact File 2022,Secondary / operator fact file — trace to primary release,Selected top-country records only; not full nationality profile or total passenger market.
+2022,3,United Kingdom,4.6,Dubai Airports Fact File 2022,Secondary / operator fact file — trace to primary release,Selected top-country records only; not full nationality profile or total passenger market.
+2022,4,Pakistan,3.7,Dubai Airports Fact File 2022,Secondary / operator fact file — trace to primary release,Selected top-country records only; not full nationality profile or total passenger market.
+2022,5,United States,3.0,Dubai Airports Fact File 2022,Secondary / operator fact file — trace to primary release,Selected top-country records only; not full nationality profile or total passenger market.
+2023,1,India,11.9,"Moodie Davitt Report / TR Business, citing Dubai Airports 2023 results",Secondary / operator fact file — trace to primary release,Selected top-country records only; not full nationality profile or total passenger market.
+2023,2,Saudi Arabia,6.7,"Moodie Davitt Report / TR Business, citing Dubai Airports 2023 results",Secondary / operator fact file — trace to primary release,Selected top-country records only; not full nationality profile or total passenger market.
+2023,3,United Kingdom,5.9,"Moodie Davitt Report / TR Business, citing Dubai Airports 2023 results",Secondary / operator fact file — trace to primary release,Selected top-country records only; not full nationality profile or total passenger market.
+2023,4,Pakistan,4.2,"Moodie Davitt Report / TR Business, citing Dubai Airports 2023 results",Secondary / operator fact file — trace to primary release,Selected top-country records only; not full nationality profile or total passenger market.
+2023,5,United States,3.6,"Moodie Davitt Report / TR Business, citing Dubai Airports 2023 results",Secondary / operator fact file — trace to primary release,Selected top-country records only; not full nationality profile or total passenger market.
+2023,6,Russia,2.5,"Moodie Davitt Report / TR Business, citing Dubai Airports 2023 results",Secondary / operator fact file — trace to primary release,Tied rank 6 (Russia and Germany); preserve both records.
+2023,6,Germany,2.5,"Moodie Davitt Report / TR Business, citing Dubai Airports 2023 results (tied with Russia)",Secondary / operator fact file — trace to primary release,Tied rank 6 (Russia and Germany); preserve both records.

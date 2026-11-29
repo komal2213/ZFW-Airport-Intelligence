@@ -1,0 +1,17 @@
+UNIT 19 — DATA CLEANING AND VALIDATION LOG
+
+Original supplied CSVs were not overwritten. Cleaned copies preserve original values and add audit flags.
+
+Rules applied:
+1. Retained original rows and original source strings.
+2. Did not fill missing years or missing passenger counts.
+3. Added source-quality and comparability flags.
+4. Calculated YoY only for consecutive years within the same airport where the supplied figures were not explicitly derived and the airport definition was comparable.
+5. Flagged Abu Dhabi 2023 figure as emirate-wide (including Al Ain), not a standalone AUH figure.
+6. Flagged estimated/derived RAK figures and estimated DXB 2017 figure.
+7. Kept GCC totals as exploratory because passenger definitions are mixed.
+8. Kept DXB country-market records as selected top-country data, not a full nationality profile.
+9. Kept AUH/SHJ route records separated by metric type and period; undisclosed SHJ passenger count remains blank.
+
+Important: these are transparent working copies, not a claim that every source has been independently verified. Primary-source confirmation remains necessary for lower-confidence values.
+10. External primary-source cross-check: Dubai Airports reports 86,994,365 DXB guests in 2023 (official release); supplied 86.88m is a lower rounded/secondary-source value. Sharjah Airport Authority reports 15,356,212 in 2023, consistent with supplied 15.36m rounded. Abu Dhabi Airports later reports 22.9m across its five airports in 2023; supplied AUH 22.4m is emirate-wide per its cited source and is not a standalone AUH measure. These comparison values are stored as separate reference fields; supplied values are not silently overwritten.

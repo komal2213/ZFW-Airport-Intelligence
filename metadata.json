@@ -1,0 +1,6 @@
+{
+  "name": "ZFW Nexus",
+  "description": "Luxury Airport Expansion Intelligence Platform for Zafeer Fine Jewellery & Watches (ZFW), analyzing UAE hubs (DXB, AUH, SHJ), GCC corridors, and international passenger markets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

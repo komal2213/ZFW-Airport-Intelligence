@@ -1,0 +1,5 @@
+file,rows,original_columns,duplicate_check,issues,handling_decision
+UAE_Airport_Annual_Passenger_Traffic.csv,26,4,No exact duplicate rows detected,Gaps in years; estimated/derived values; AUH 2023 is emirate-wide including Al Ain; source quality varies,Use only valid consecutive years and same airport definition; exclude AUH 2023 from single-airport YoY
+GCC_Top_Airports_Ranking_2023.csv,8,5,No exact duplicate rows detected,Only 8 airports; total vs international definitions mixed; JED includes domestic/Hajj/Umrah; AUH includes Al Ain; derived/secondary sources,Exploratory only; do not label as strict international ranking
+DXB_Top_Destination_Countries.csv,16,5,No exact duplicate rows detected,"Only selected top countries in 2018, 2022, 2023; Russia/Germany tied at rank 6",Use as selected DXB market mix; do not infer full passenger nationality distribution
+AUH_SHJ_Top_Routes_and_Markets.csv,22,6,No exact duplicate rows detected,One missing passenger count; mixed metric types and periods; SHJ partial Jul-Aug 2023,Analyse each metric_type and period separately; do not combine missing or partial values
