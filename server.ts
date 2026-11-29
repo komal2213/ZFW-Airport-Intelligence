@@ -24,7 +24,7 @@ import type {
 
 dotenv.config();
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 const DEMO_DATA_PATH = path.resolve(process.cwd(), 'data', 'zfw_demo_dataset.json');
 
 function loadDemoDatasetFromDisk(): ZfwDatasetPayload {
